@@ -9,6 +9,11 @@
       ],
       "control": [
         "<END>"
+      ],
+      "initialSymbols": [
+        "al",
+        "pha",
+        "beta"
       ]
     },
     "v2": {
@@ -24,6 +29,11 @@
       ],
       "control": [
         "<END>"
+      ],
+      "initialSymbols": [
+        "al",
+        "pha",
+        "beta"
       ]
     }
   },
@@ -45,6 +55,11 @@
     {
       "draft": "D1",
       "part": "END>"
+    },
+    {
+      "draft": "D1",
+      "part": " <END>",
+      "mode": "literal"
     }
   ],
   "boundary": {
@@ -68,5 +83,23 @@
     "draft": "D1",
     "edition": "v2",
     "startsAt": 9
-  }
+  },
+  "accounts": [
+    {
+      "draft": "D1",
+      "device": "edge",
+      "edition": "v1",
+      "meter": "settled",
+      "endByte": 9,
+      "used": 6
+    },
+    {
+      "draft": "D1",
+      "device": "edge",
+      "edition": "v2",
+      "meter": "estimated",
+      "endByte": 13,
+      "used": 5
+    }
+  ]
 }
