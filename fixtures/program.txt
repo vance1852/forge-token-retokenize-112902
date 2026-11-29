@@ -1,0 +1,4 @@
+edition 1 merges "al"+"pha"; block token "<END>"
+edition 2 merges "alpha"+"beta" before "al"+"pha"; block token "<END>"
+boundary none inside "alphabeta"
+literal "<END>" requires escape

@@ -1,0 +1,72 @@
+{
+  "vocab": {
+    "v1": {
+      "merges": [
+        [
+          "al",
+          "pha"
+        ]
+      ],
+      "control": [
+        "<END>"
+      ]
+    },
+    "v2": {
+      "merges": [
+        [
+          "alpha",
+          "beta"
+        ],
+        [
+          "al",
+          "pha"
+        ]
+      ],
+      "control": [
+        "<END>"
+      ]
+    }
+  },
+  "spans": [
+    {
+      "draft": "D1",
+      "part": "🧪alpha",
+      "endByte": 9
+    },
+    {
+      "draft": "D1",
+      "part": "beta",
+      "endByte": 13
+    },
+    {
+      "draft": "D1",
+      "part": "<"
+    },
+    {
+      "draft": "D1",
+      "part": "END>"
+    }
+  ],
+  "boundary": {
+    "maxTokens": 10,
+    "reserve": 2,
+    "canCutAfter": [
+      4,
+      13
+    ]
+  },
+  "accepted": [
+    {
+      "draft": "D1",
+      "edition": "v1",
+      "endByte": 9,
+      "used": 6,
+      "mode": "literal"
+    }
+  ],
+  "edit": {
+    "draft": "D1",
+    "edition": "v2",
+    "startsAt": 9
+  }
+}
